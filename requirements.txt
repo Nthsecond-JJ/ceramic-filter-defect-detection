@@ -1,0 +1,3 @@
+# Python 3.10/3.11；GPU 用户请先按 PyTorch 官方说明安装对应 CUDA 版本。
+ultralytics==8.3.163
+opencv-python>=4.8,<6

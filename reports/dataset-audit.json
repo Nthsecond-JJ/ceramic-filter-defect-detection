@@ -1,0 +1,58 @@
+{
+  "date": "2026-10-09",
+  "method": "SHA-256 exact file match; no perceptual or scene similarity audit",
+  "splits": {
+    "train": {
+      "images": 232,
+      "label_files": 219,
+      "excluded_metadata_files": [
+        "classes.txt"
+      ],
+      "empty_labels": 0,
+      "images_without_label": [
+        "002_00016.jpg",
+        "002_00017.jpg",
+        "002_00018.jpg",
+        "002_00019.jpg",
+        "002_00046.jpg",
+        "002_00048.jpg",
+        "002_00049.jpg",
+        "002_00053.jpg",
+        "004_00089.jpg",
+        "004_00090.jpg",
+        "004_00099.jpg",
+        "004_00100.jpg",
+        "004_00102.jpg"
+      ],
+      "invalid_label_files": []
+    },
+    "val": {
+      "images": 111,
+      "label_files": 108,
+      "excluded_metadata_files": [
+        "classes.txt"
+      ],
+      "empty_labels": 0,
+      "images_without_label": [
+        "002_00014.jpg",
+        "002_00015.jpg",
+        "002_00047.jpg"
+      ],
+      "invalid_label_files": []
+    },
+    "test": {
+      "images": 0,
+      "label_files": 0,
+      "excluded_metadata_files": [],
+      "empty_labels": 0,
+      "images_without_label": [],
+      "invalid_label_files": []
+    }
+  },
+  "train_val_identical_hashes": 17,
+  "limitations": [
+    "No independent test split",
+    "Missing labels are not verified negatives",
+    "Exact hashes do not identify adjacent-frame or scene leakage"
+  ]
+}

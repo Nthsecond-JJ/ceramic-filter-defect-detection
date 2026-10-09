@@ -1,0 +1,16 @@
+[
+  {
+    "file": "weights/blade-best.pt",
+    "sha256": "8ff47893c0b7ec5e41c679457ed2fb9e1f6bc0a86532d1a777be65e722685a68",
+    "source_sha256": "3f9bf637d03c7a2ef21363b464ae98fafa6e2e3eac5c8b7edd4cf247ea70fc04",
+    "bytes": 40529432,
+    "metadata_change": "Removed absolute local paths; all model state tensors verified identical"
+  },
+  {
+    "file": "weights/missing-best.pt",
+    "sha256": "f2fae5a9d069e48d04cd55008dca33495843e4d5d618f7edf71462e07505c049",
+    "source_sha256": "0d580c4e07acb1daeb26e1761a08aca559ce94312405753c16346a846bc790f6",
+    "bytes": 51258191,
+    "metadata_change": "Removed absolute local paths; all model state tensors verified identical"
+  }
+]

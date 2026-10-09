@@ -1,0 +1,49 @@
+{
+  "date": "2026-10-09",
+  "python": "3.11",
+  "ultralytics": "8.3.163",
+  "torch": "2.5.0+cu118",
+  "opencv": "5.0.0",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "temporal_unit_tests": {
+    "passed": 8,
+    "command": "python -m unittest discover -s tests -v"
+  },
+  "inference_runs": [
+    {
+      "device": "cpu",
+      "frames": 30,
+      "decoded_frames": 30,
+      "csv_rows": 30,
+      "fps": 30.0,
+      "no_temporal": false,
+      "max_frames": 30,
+      "candidate_boxes_total": 119,
+      "displayed_boxes_total": 109
+    },
+    {
+      "device": "0",
+      "frames": 150,
+      "decoded_frames": 150,
+      "csv_rows": 150,
+      "fps": 30.0,
+      "no_temporal": false,
+      "max_frames": 0,
+      "candidate_boxes_total": 377,
+      "displayed_boxes_total": 352
+    },
+    {
+      "device": "0",
+      "frames": 150,
+      "decoded_frames": 150,
+      "csv_rows": 150,
+      "fps": 30.0,
+      "no_temporal": false,
+      "max_frames": 0,
+      "candidate_boxes_total": 377,
+      "displayed_boxes_total": 352
+    }
+  ],
+  "published_example_decoded_frames": 150,
+  "scope": "Execution and output integrity only; not an accuracy or speed benchmark. Clean-environment installation not tested."
+}

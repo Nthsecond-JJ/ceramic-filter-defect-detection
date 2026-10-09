@@ -1,0 +1,8 @@
+# 复制后将 path 改为自己电脑上数据集的绝对路径。
+# 目录结构见 docs/DATASET.md；训练前按视频或场景分组重建划分。
+path: /absolute/path/to/missing_dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: missing
